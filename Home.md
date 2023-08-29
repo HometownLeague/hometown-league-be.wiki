@@ -5,4 +5,4 @@
 ### 노션 API 명세서
 
 ## 회의록
-1. 2023.08.29 회의록
+1. [2023.08.29 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023%E2%80%9008%E2%80%9029--%ED%9A%8C%EC%9D%98%EB%A1%9D)
