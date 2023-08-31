@@ -6,4 +6,4 @@
 ### [04. 노션 API 명세서](https://www.notion.so/API-540ff3b9f4f14cdcb352c6a0d7cfa19c?pvs=4)
 
 ## 회의록
-1. [2023.08.29 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023%E2%80%9008%E2%80%9029--%ED%9A%8C%EC%9D%98%EB%A1%9D)
+1. [2023.08.29 회의록](https://www.notion.so/API-ae6e1a402b91491a94d456cf763c0c16?pvs=4)
