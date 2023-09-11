@@ -2,7 +2,7 @@
 ### [01. 접속정보](https://github.com/HometownLeague/hometown-league-be/wiki/01.-%EC%A0%91%EC%86%8D%EC%A0%95%EB%B3%B4)
 ### [02. 기능명세서](https://github.com/HometownLeague/hometown-league-be/wiki/02.-%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
 ### [03. API 명세서](http://218.232.175.4:49156/rest/docs.do)
-### [04. 노션 API 명세서](https://www.notion.so/API-540ff3b9f4f14cdcb352c6a0d7cfa19c?pvs=4)
+### [04. 노션 API 명세서](https://www.notion.so/API-ae6e1a402b91491a94d456cf763c0c16)
 
 ## 회의록
 1. [2023.08.29 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023%E2%80%9008%E2%80%9029--%ED%9A%8C%EC%9D%98%EB%A1%9D)
