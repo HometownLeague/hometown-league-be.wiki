@@ -14,4 +14,4 @@
 7. [2023.10.01 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023.10.01-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 8. [2023.10.05 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023.10.05-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 9. [2023.10.16 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023.10.16-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-10. [2023.11.08](https://github.com/HometownLeague/hometown-league-be/wiki/2023.11.08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+10. [2023.11.08 회의록](https://github.com/HometownLeague/hometown-league-be/wiki/2023.11.08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
